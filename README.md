@@ -73,7 +73,7 @@ Locais e pessoas são fictícios. Os dados ficam neste navegador, em `localStora
 
 Não há GPS ao vivo, trânsito, aplicativo nativo, operação offline com sincronização, controle sanitário ou validação das estradas para dimensões/peso do caminhão. O tempo mostrado inclui somente deslocamento. Um bloqueio afeta o segmento mais próximo, não toda uma estrada. Não há simulação apresentada como rastreamento real.
 
-Escolas, cardápios, nutrição, demandas alimentares e estoque de produtos da cooperativa ficaram fora da navegação desta derivação para leite. As páginas originais foram preservadas em `referencia-original/app`; os componentes e módulos de apoio permanecem em `web`. O fluxo demonstrado usa `web/components/milk` e `web/lib/milk`, sem chamar as APIs/banco da cooperativa.
+Escolas, cardápios, nutrição, demandas alimentares e estoque de produtos da cooperativa ficaram fora da navegação desta derivação para leite. As telas do protótipo de leite ficam em `web/app`. O fluxo demonstrado usa `web/components/milk` e `web/lib/milk`, sem chamar as APIs ou o banco da cooperativa.
 
 ## Lean UX
 
